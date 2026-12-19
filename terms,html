@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Terms and Conditions (Terms of Service) for PDF Editor – Free Forever Android application." />
+  <meta name="robots" content="index, follow" />
+  <title>Terms of Service – PDF Editor – Free Forever</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
+      --success: #047857;
+      --success-soft: #ecfdf5;
+      --warning: #b45309;
+      --warning-soft: #fffbeb;
+      --warning-border: #fde68a;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --danger-border: #fecaca;
+      --shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-alt: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #273449;
+        --primary: #60a5fa;
+        --primary-soft: rgba(59, 130, 246, 0.14);
+        --primary-border: rgba(96, 165, 250, 0.32);
+        --success: #34d399;
+        --success-soft: rgba(16, 185, 129, 0.14);
+        --warning: #fbbf24;
+        --warning-soft: rgba(245, 158, 11, 0.12);
+        --warning-border: rgba(251, 191, 36, 0.32);
+        --danger: #f87171;
+        --danger-soft: rgba(239, 68, 68, 0.12);
+        --danger-border: rgba(248, 113, 113, 0.32);
+        --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .hero-nav-link {
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 5px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+
+    .hero-nav-link:hover {
+      background: rgba(255, 255, 255, 0.24);
+      text-decoration: none;
+    }
+
+    header.hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 3.6vw, 2.35rem);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    header.hero p.subtitle {
+      margin: 0 0 20px;
+      font-size: 1.02rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 68ch;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.88rem;
+    }
+
+    .meta-item strong {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.72);
+      margin-bottom: 2px;
+    }
+
+    .meta-item span {
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    nav.toc h2 {
+      margin: 0 0 12px;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 6px 24px;
+      font-size: 0.93rem;
+    }
+
+    main.policy {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 32px 32px;
+      box-shadow: var(--shadow);
+    }
+
+    section {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 20px;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      padding-bottom: 8px;
+    }
+
+    section h2 {
+      margin: 0 0 10px;
+      font-size: 1.28rem;
+      font-weight: 750;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    section h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    section p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+    }
+
+    section p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li strong, p strong {
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.88em;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      color: var(--text);
+    }
+
+    .takeaway {
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin: 0 0 14px;
+      font-size: 0.91rem;
+      color: var(--text);
+    }
+
+    .takeaway strong {
+      color: var(--primary);
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      letter-spacing: 0.05em;
+      margin-right: 6px;
+    }
+
+    .callout {
+      background: var(--warning-soft);
+      border: 1px solid var(--warning-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .callout.danger {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+    }
+
+    .callout.success {
+      background: var(--success-soft);
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .legal-caps {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .legal-caps p:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    .contact-box p {
+      margin: 4px 0;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+      padding: 0 12px;
+    }
+
+    footer .footer-links {
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 16px 12px 48px;
+      }
+
+      header.hero {
+        padding: 26px 20px;
+      }
+
+      main.policy {
+        padding: 8px 20px 24px;
+      }
+
+      nav.toc {
+        padding: 16px 18px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 11pt;
+      }
+      header.hero {
+        background: #1d4ed8 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        box-shadow: none;
+      }
+      nav.toc, main.policy {
+        box-shadow: none;
+        border-color: #cbd5e1;
+      }
+      nav.toc, .hero-nav-link {
+        display: none;
+      }
+      a {
+        color: #1d4ed8;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="hero-badge">Legal Agreement &bull; Version 1.2.0</span>
+        <a class="hero-nav-link" href="index.html">&larr; View Privacy Policy</a>
+      </div>
+      <h1>Terms &amp; Conditions (Terms of Service)</h1>
+      <p class="subtitle">
+        These Terms govern your use of <strong>PDF Editor – Free Forever</strong>. They explain our
+        offline-first architecture, your document ownership, optional AI OCR terms, PDF encryption
+        responsibilities, and our zero-fee commitment.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <strong>Application Name</strong>
+          <span>PDF Editor – Free Forever</span>
+        </div>
+        <div class="meta-item">
+          <strong>Package Name</strong>
+          <span>com.aistudio.pdfeditor.freepdf</span>
+        </div>
+        <div class="meta-item">
+          <strong>Last Updated</strong>
+          <span>December 19, 2026</span>
+        </div>
+        <div class="meta-item">
+          <strong>Contact Email</strong>
+          <span><a href="mailto:worldevent196@gmail.com" style="color:#ffffff;text-decoration:underline;">worldevent196@gmail.com</a></span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Table of Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#agreement">1. Acceptance of Terms</a></li>
+        <li><a href="#offline-pledge">2. Offline Processing &amp; Privacy Guarantee</a></li>
+        <li><a href="#user-content">3. User Content &amp; Ownership</a></li>
+        <li><a href="#ai-ocr-terms">4. AI OCR Terms (Firebase AI Logic)</a></li>
+        <li><a href="#permitted-use">5. Permitted Use &amp; User Conduct</a></li>
+        <li><a href="#security-encryption">6. Password Protection &amp; Encryption</a></li>
+        <li><a href="#pricing-guarantee">7. Zero Fees &amp; Free Forever</a></li>
+        <li><a href="#warranty-disclaimer">8. Disclaimer of Warranties</a></li>
+        <li><a href="#limitation-liability">9. Limitation of Liability</a></li>
+        <li><a href="#open-source-governing">10. Open Source, Changes &amp; Contact</a></li>
+      </ol>
+    </nav>
+
+    <main class="policy">
+      <section id="agreement">
+        <h2>1. Acceptance of Terms</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>Using the app confirms your agreement to these Terms.</div>
+        <p>
+          Welcome to <strong>PDF Editor – Free Forever</strong> (&ldquo;the Application&rdquo;,
+          &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;). These Terms and Conditions and
+          Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the PDF Editor mobile
+          application for Android (package identifier <code>com.aistudio.pdfeditor.freepdf</code>).
+        </p>
+        <p>
+          By downloading, installing, accessing, or using any feature of the Application, you acknowledge
+          that you have read, understood, and agree to be legally bound by these Terms and our associated
+          <a href="index.html">Privacy Policy</a>. If you do not agree to these Terms, you must
+          immediately discontinue use of the Application and uninstall it from your device.
+        </p>
+        <p>
+          These Terms apply to all users, including individuals using the Application for personal,
+          academic, non-profit, or commercial purposes. You represent and warrant that you possess the
+          legal capacity to accept these Terms in your jurisdiction.
+        </p>
+      </section>
+
+      <section id="offline-pledge">
+        <h2>2. 100% Offline Processing &amp; Privacy Guarantee</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>Your files never leave your device for standard PDF operations.</div>
+        <p>
+          PDF Editor is engineered with an offline-first architecture. All standard PDF operations—including
+          rendering, page viewing, freehand drawing, highlighter strokes, text box overlays, signature
+          stamping, shapes, document merging, page extraction/splitting, page rotation, image-to-PDF
+          conversion, metadata editing, password protection, and file compression—are executed exclusively
+          on your local device hardware using the embedded Apache PDFBox engine and Android&rsquo;s
+          <code>PdfRenderer</code>.
+        </p>
+        <p>
+          We do not collect, monitor, upload, store, inspect, or sell your documents, text, images, or
+          signature files to any central server, cloud database, or third-party advertising network. No
+          user account, registration, login, email address, or phone number is ever required to access
+          the full functionality of the Application.
+        </p>
+      </section>
+
+      <section id="user-content">
+        <h2>3. User Content &amp; Intellectual Property Ownership</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>You own 100% of your documents, signatures, and exported files.</div>
+        <p>
+          You retain complete, exclusive, and unencumbered ownership of all intellectual property rights,
+          copyrights, and titles in and to any documents, text, images, photos, signatures, or files that
+          you import, create, edit, or export using the Application (&ldquo;User Content&rdquo;).
+        </p>
+        <p>
+          We claim zero ownership, license, or intellectual property rights over your User Content.
+          Because your files remain strictly stored on your local device storage, we have no access to
+          your files and cannot view, edit, reproduce, or distribute them under any circumstances.
+        </p>
+        <p>
+          You represent and warrant that you own or possess all necessary rights, licenses, and
+          permissions to edit, annotate, merge, compress, protect, or sign the documents you process
+          using the Application.
+        </p>
+      </section>
+
+      <section id="ai-ocr-terms">
+        <h2>4. AI Optical Character Recognition (OCR) Terms</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>OCR runs strictly on demand with encrypted transmission and no developer data harvesting.</div>
+        <p>
+          The Application provides an optional Optical Character Recognition (OCR) utility powered by
+          <strong>Google Firebase AI Logic (Gemini API)</strong> to extract text and layout coordinates
+          from scanned documents and embed an invisible, searchable PDF text layer.
+        </p>
+        <p>When you explicitly initiate the OCR feature on selected pages:</p>
+        <ul>
+          <li>The rendered raster image of the selected page(s) is transmitted via encrypted HTTPS (TLS) directly to Google Firebase AI Logic with Firebase App Check attestation solely to perform text recognition.</li>
+          <li>The recognized text and coordinates are returned directly to your device and embedded into the PDF file via Apache PDFBox.</li>
+          <li>We do not store, catalog, train on, or retain your document images or extracted text on any developer servers.</li>
+          <li>Processing of OCR data is subject to Google Cloud and Firebase AI Logic security and privacy standards, as well as the <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Google Terms of Service</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+        </ul>
+        <p>
+          You may use the Application entirely without initiating OCR if you require strictly air-gapped,
+          zero-network document workflows.
+        </p>
+      </section>
+
+      <section id="permitted-use">
+        <h2>5. Permitted Use &amp; User Conduct</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>Use the app legally and responsibly for genuine document tasks.</div>
+        <p>
+          You are granted a personal, non-exclusive, non-transferable, revocable license to use the
+          Application on Android devices that you own or control, strictly in compliance with these Terms.
+        </p>
+        <p>You agree that you will <strong>NOT</strong> use the Application to:</p>
+        <ol>
+          <li>Violate any applicable municipal, state, national, or international law, statute, or regulation.</li>
+          <li>Infringe upon or misappropriate the copyrights, trademarks, trade secrets, patents, or privacy rights of any third party.</li>
+          <li>Forge, falsify, or fraudulently alter official legal, governmental, financial, identification, or contractual documents or signatures without legal authorization.</li>
+          <li>Embed or distribute malicious software, viruses, trojans, ransomware, or corrupt data within PDF files.</li>
+          <li>Attempt to reverse engineer, decompile, disassemble, or derive source code from the Application, except where permitted by applicable open-source licenses or mandatory statutory law.</li>
+        </ol>
+      </section>
+
+      <section id="security-encryption">
+        <h2>6. PDF Password Protection &amp; Encryption Disclaimer</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>Save your PDF passwords carefully; developers cannot recover forgotten passwords.</div>
+        <p>
+          The Application provides standard PDF cryptographic encryption (via the Apache PDFBox Standard
+          Security Handler) allowing users to assign User Passwords (required to open documents) and
+          Owner Passwords (restricting printing, editing, or copying).
+        </p>
+        <div class="callout danger">
+          <strong>CRITICAL SECURITY NOTICE:</strong> Because PDF Editor operates in a decentralized,
+          offline environment without user accounts, developer master keys, or recovery backdoors:
+          <ul>
+            <li><strong>NEITHER THE DEVELOPERS NOR THE APPLICATION CAN RECOVER, RESET, OR BYPASS FORGOTTEN OR LOST PASSWORDS.</strong></li>
+            <li>If you encrypt a PDF file and lose or forget the password, the contents of that document may be permanently inaccessible.</li>
+            <li>You bear sole and exclusive responsibility for recording, backing up, and safeguarding all passwords and encryption keys applied to your documents. We disclaim any liability for inaccessible data resulting from lost passwords.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="pricing-guarantee">
+        <h2>7. Zero Fees &amp; Free Forever Commitment</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>No subscriptions, no hidden paywalls, and no arbitrary feature limits.</div>
+        <div class="callout success">
+          PDF Editor is committed to being Free Forever. All document editing, drawing, highlighting,
+          signing, merging, splitting, watermarking, metadata inspection, rotating, compressing, and OCR
+          tools are accessible without recurring subscription fees, in-app purchases, paid paywalls, or
+          document page quotas.
+        </div>
+        <p>
+          We do not enforce forced trial periods, degraded output resolutions, artificial page limits, or
+          intrusive commercial watermarks on your exported documents. The Application is delivered as an
+          honest, fully capable productivity tool for everyone.
+        </p>
+      </section>
+
+      <section id="warranty-disclaimer">
+        <h2>8. Disclaimer of Warranties</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>The software is provided &ldquo;AS IS&rdquo; without guarantees; always verify critical documents.</div>
+        <div class="legal-caps">
+          <p>
+            TO THE MAXIMUM EXTENT PERMITTED UNDER APPLICABLE LAW, THE APPLICATION IS PROVIDED ON AN
+            &ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE&rdquo; BASIS, WITH ALL FAULTS AND WITHOUT
+            WARRANTY OF ANY KIND.
+          </p>
+          <p>
+            THE DEVELOPERS, CONTRIBUTORS, AND AFFILIATES EXPRESSLY DISCLAIM ALL WARRANTIES, WHETHER
+            EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES
+            OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, SYSTEM INTEGRATION,
+            QUIET ENJOYMENT, AND NON-INFRINGEMENT.
+          </p>
+          <p>WITHOUT LIMITING THE FOREGOING, WE DO NOT WARRANT THAT:</p>
+          <ul>
+            <li>(A) THE APPLICATION WILL MEET YOUR SPECIFIC BUSINESS OR LEGAL REQUIREMENTS;</li>
+            <li>(B) THE APPLICATION WILL OPERATE UNINTERRUPTED, ERROR-FREE, OR FREE OF BUGS OR COMPATIBILITY ISSUES WITH EVERY HARDWARE MODEL OR ANDROID OS VERSION;</li>
+            <li>(C) PROCESSED DOCUMENTS WILL BE INDEFINITELY SECURE FROM HARDWARE FAILURE, SYSTEM CORRUPTION, OR DATA LOSS;</li>
+            <li>(D) OPTICAL CHARACTER RECOGNITION (OCR) OUTPUT WILL BE 100% ACCURATE OR SUITABLE FOR LEGAL CERTIFICATION WITHOUT HUMAN REVIEW.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="limitation-liability">
+        <h2>9. Limitation of Liability</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>Always maintain external backups of your critical documents and contracts.</div>
+        <div class="legal-caps">
+          <p>
+            TO THE EXTENT PERMITTED BY APPLICABLE LAW, UNDER NO LEGAL THEORY (WHETHER IN CONTRACT, TORT,
+            NEGLIGENCE, STRICT LIABILITY, OR OTHERWISE) SHALL THE DEVELOPERS, AUTHORS, OR CONTRIBUTORS BE
+            LIABLE TO YOU OR ANY THIRD PARTY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY,
+            PUNITIVE, OR CONSEQUENTIAL DAMAGES.
+          </p>
+          <p>
+            THIS INCLUDES, WITHOUT LIMITATION, DAMAGES FOR LOSS OF PROFITS, BUSINESS INTERRUPTION, LOSS
+            OF DATA, DAMAGE TO FILES, CORRUPTION OF DOCUMENT FORMATS, DEVICE MALFUNCTION, OR INABILITY TO
+            ACCESS ENCRYPTED DOCUMENTS, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+          </p>
+          <p>
+            YOU ACKNOWLEDGE THAT YOU ARE SOLELY RESPONSIBLE FOR MAINTAINING INDEPENDENT BACKUPS OF ALL
+            CRITICAL DOCUMENTS AND SENSITIVE FILES STORED ON YOUR DEVICE STORAGE OR PROCESSED WITH THE
+            APPLICATION.
+          </p>
+        </div>
+      </section>
+
+      <section id="open-source-governing">
+        <h2>10. Open Source Notices, Changes &amp; Contact</h2>
+        <div class="takeaway"><strong>Key Takeaway:</strong>Open-source components are honored and these Terms govern your app use.</div>
+        <h3>Open Source Software</h3>
+        <p>
+          PDF Editor is developed using open-source technologies, notably <strong>Apache PDFBox Android</strong>
+          (licensed under the
+          <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener noreferrer">Apache License, Version 2.0</a>).
+          All third-party software components, libraries, and fonts are used in compliance with their
+          respective licenses. Nothing in these Terms limits your rights under the terms of any
+          applicable open-source software license.
+        </p>
+
+        <h3>Modifications to Terms</h3>
+        <p>
+          We reserve the right to revise, update, or modify these Terms at our discretion to reflect
+          software improvements, regulatory changes, or new platform features. Any revised Terms will be
+          posted directly within the Application and on this page along with an updated
+          &ldquo;Last Updated&rdquo; date. Your continued use of the Application following the
+          publication of changes constitutes acceptance of the revised Terms.
+        </p>
+
+        <h3>Severability</h3>
+        <p>
+          If any provision of these Terms is found to be unlawful, void, or unenforceable, that provision
+          shall be deemed severable and shall not affect the validity and enforceability of the remaining
+          provisions.
+        </p>
+
+        <h3>Contact &amp; Questions</h3>
+        <p>
+          For questions, clarifications, feedback, or legal inquiries regarding these Terms and
+          Conditions, please contact us:
+        </p>
+        <div class="contact-box">
+          <p><strong>App:</strong> PDF Editor – Free Forever</p>
+          <p><strong>Package Name:</strong> <code>com.aistudio.pdfeditor.freepdf</code></p>
+          <p><strong>Email:</strong> <a href="mailto:worldevent196@gmail.com">worldevent196@gmail.com</a></p>
+          <p><strong>Related Document:</strong> <a href="index.html">Privacy Policy</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="footer-links">
+        <a href="index.html">Privacy Policy</a> &bull; <a href="terms.html">Terms of Service</a>
+      </p>
+      <p>&copy; 2026 PDF Editor – Free Forever. All rights reserved.</p>
+      <p>Version 1.2.0 &bull; Last Updated: December 19, 2026 &bull; This page contains no cookies, ads, or tracking scripts.</p>
+    </footer>
+  </div>
+</body>
+</html>
